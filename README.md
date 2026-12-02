@@ -24,18 +24,13 @@ I'm currently actively exploring cybersecurity, dApps, and back-end services.
   <br>
   <br>
   
-### Github Statistic
+### GitHub Statistics
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=denasatwika&show_icons=true&hide_border=true&bg_color=22272e&title_color=58a6ff&icon_color=79c0ff&text_color=c9d1d9" alt="denasatwika's GitHub stats" width="49%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=denasatwika&theme=github-dark&hide_border=true&background=22272e" alt="denasatwika's GitHub streak" width="49%"/>
+  <img src="https://github-readme-stats-pink-seven.vercel.app/api?username=denasatwika&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=22272e&title_color=58a6ff&icon_color=79c0ff&text_color=c9d1d9" alt="denasatwika's GitHub stats" width="49%"/>
+  <img src="https://streak-stats.demolab.com?user=denasatwika&theme=github-dark&hide_border=true&background=22272e" alt="denasatwika's GitHub streak" width="49%"/>
   <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=denasatwika&layout=compact&hide_border=true&bg_color=22272e&title_color=58a6ff&text_color=c9d1d9&t=1" alt="Top Languanges" width="41%" />
+  <img src="https://github-readme-stats-pink-seven.vercel.app/api/top-langs/?username=denasatwika&layout=compact&langs_count=8&hide_border=true&bg_color=22272e&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" width="41%"/>
 </p>
-
-<p align="left">
-<a href="https://github.com/denasatwika">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=denasatwika&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=denasatwika&layout=compact&langs_count=8&theme=algolia"/>
 </a>
 </p>
 
