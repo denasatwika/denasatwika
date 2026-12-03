@@ -11,8 +11,6 @@ I'm currently actively exploring cybersecurity, dApps, and back-end services.
 
 ## 📚 Currently Learning
 ![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat&logo=owasp&logoColor=white)
-![Blockchain](https://img.shields.io/badge/Blockchain%20Technology-orange?style=flat&logo=blockchain&logoColor=white)
-![NFT](https://img.shields.io/badge/NFT-Minting,%20Buying%20&%20Selling%20Logic-blueviolet?style=flat&logo=ethereum&logoColor=white)
 
 ### Tech Stack
   <a href="#"><img align="left" alt="JavaScript" title="JavaScript" width="21px" src="https://upload.wikimedia.org/wikipedia/commons/9/99/Unofficial_JavaScript_logo_2.svg" /></a>
